@@ -1,0 +1,1 @@
+C:\Users\Bartek\task_manager\target\debug\libtask_manager.rlib: C:\Users\Bartek\task_manager\src\error.rs C:\Users\Bartek\task_manager\src\lib.rs C:\Users\Bartek\task_manager\src\model.rs C:\Users\Bartek\task_manager\src\persistence.rs C:\Users\Bartek\task_manager\src\store.rs
